@@ -28,6 +28,7 @@ export default defineConfig({
       {
         text: 'Start',
         items: [
+          { text: 'Why Kovex', link: '/docs/why' },
           { text: 'Getting started', link: '/docs/getting-started' },
           { text: 'Install', link: '/docs/install' },
           { text: 'Starter app', link: '/docs/starter' },
